@@ -98,15 +98,6 @@ DataTrust Nexus is a **blockchain-powered credential verification platform** tha
 ✅ **Student privacy** - encrypted data with controlled access
 ✅ **Audit compliance** - complete trail of all credential activities
 
-### For Employers & HR Departments
-
-✅ **Instant verification** - verify credentials in seconds, not weeks
-✅ **Zero fake credentials** - cryptographically impossible to forge
-✅ **Cost savings** - eliminate background check expenses
-✅ **Hire with confidence** - verified qualifications for all candidates
-✅ **International hiring** - verify foreign credentials easily
-✅ **Compliance ready** - complete audit trail for regulations
-✅ **Time efficiency** - no more waiting for university responses
 
 ### For Job Seekers & Professionals
 
@@ -262,7 +253,6 @@ DataTrust Nexus is a **blockchain-powered credential verification platform** tha
 | Feature | Traditional System | DataTrust Nexus |
 |---------|-------------------|-----------------|
 | **Verification Time** | 2-4 weeks | < 10 seconds |
-| **Cost per Verification** | $50-200 | $0.01-0.10 |
 | **Fraud Prevention** | Manual checks | Cryptographic guarantee |
 | **Forgery Possibility** | High (PDFs, paper) | Impossible (SHA-256) |
 | **Geographic Limitations** | Yes | No (global) |
@@ -556,19 +546,6 @@ BlockDAG maintains all the security benefits of blockchain:
 - 🔍 **Transparency** - All transactions are publicly verifiable
 - 📊 **Accountability** - Complete audit trail for compliance
 
-#### 💰 **Cost Advantage**
-
-| Cost Factor | Traditional Blockchain | BlockDAG | Savings |
-|-------------|----------------------|----------|---------|
-| **Gas Fees** | $5-50 per transaction | $0.01-0.10 | **99% cheaper** |
-| **Verification Cost** | $50-200 | $0.01-0.10 | **99% cheaper** |
-| **Infrastructure** | High (slow queries) | Low (fast queries) | **90% cheaper** |
-
-**Cost Benefits**:
-- 🎓 **Institutions**: 94% cost reduction ($43K → $2.5K per 1,000 credentials)
-- 🏢 **Employers**: 99% cost reduction ($50K → $500 per 100 hires)
-- 💼 **Students**: Free verification for job applications
-- 🌍 **Global**: Affordable for developing countries
 
 #### 🌍 **Scalability Advantage**
 
@@ -630,16 +607,16 @@ BlockDAG's parallel processing architecture enables:
 ### BlockDAG Network Details
 
 **Deployed Contracts**:
-- **InstitutionRegistry**: `0x5e845012B9c5347daB42DA4b5AC2669970b3B5cE`
-- **DataVaultContract**: `0x8D9e9A1999C8D33E335bEA01A25E0A6698D32168`
-- **AccessControlContract**: `0x6e951aC90F0ea195af2991938DCcBbD845c424D3`
-- **AuditTrailContract**: `0x4b7CFa26D4e5abA247240B117a8B25fBB7476261`
+- **InstitutionRegistry**: `0xe614EEc012E5891238f199C6Cfc7FC1F98Dcd6b8`
+- **DataVaultContract**: `0xb3aa8f9F84745aa2923D163C69aE899d7E5Fd580`
+- **AccessControlContract**: `0x792E265c636D20950B865603cF117823eC19cC23`
+- **AuditTrailContract**: `0xCFe971767Ee7690B677E91E23c6ff16a70d03E13`
 
 **View on BlockDAG Explorer**:
-- [InstitutionRegistry](https://awakening.bdagscan.com/address/0x5e845012B9c5347daB42DA4b5AC2669970b3B5cE)
-- [DataVaultContract](https://awakening.bdagscan.com/address/0x8D9e9A1999C8D33E335bEA01A25E0A6698D32168)
-- [AccessControlContract](https://awakening.bdagscan.com/address/0x6e951aC90F0ea195af2991938DCcBbD845c424D3)
-- [AuditTrailContract](https://awakening.bdagscan.com/address/0x4b7CFa26D4e5abA247240B117a8B25fBB7476261)
+- [InstitutionRegistry](https://awakening.bdagscan.com/address/0xe614EEc012E5891238f199C6Cfc7FC1F98Dcd6b8)
+- [DataVaultContract](https://awakening.bdagscan.com/address/0xb3aa8f9F84745aa2923D163C69aE899d7E5Fd580)
+- [AccessControlContract](https://awakening.bdagscan.com/address/0x792E265c636D20950B865603cF117823eC19cC23)
+- [AuditTrailContract](https://awakening.bdagscan.com/address/0xCFe971767Ee7690B677E91E23c6ff16a70d03E13)
 
 ### Why Not Ethereum or Other Blockchains?
 
@@ -647,7 +624,6 @@ BlockDAG's parallel processing architecture enables:
 |---------|----------|---------|----------|--------|
 | **Speed** | 15 TPS | 7,000 TPS | 10,000+ TPS | 🏆 BlockDAG |
 | **Confirmation** | 12-15 min | 2-3 sec | < 10 sec | 🏆 BlockDAG |
-| **Cost** | $5-50/tx | $0.01/tx | $0.01/tx | 🏆 BlockDAG |
 | **Scalability** | Limited | Good | Excellent | 🏆 BlockDAG |
 | **Security** | High | High | High | 🏆 Tie |
 | **Decentralization** | High | Medium | High | 🏆 BlockDAG |
@@ -667,12 +643,6 @@ BlockDAG's parallel processing architecture enables:
 - 📊 **10,000 credentials issued**: < 30 seconds
 - 📊 **100,000 queries**: No slowdown
 - 📊 **Peak load**: Handles 10,000+ TPS without issues
-
-**Cost Analysis**:
-- 💰 **Per credential issuance**: $0.01-0.05
-- 💰 **Per verification**: $0.001-0.01
-- 💰 **Monthly infrastructure**: < $100 for 1M verifications
-- 💰 **Total cost per credential**: < $0.10 (vs. $50-200 traditional)
 
 ## 📁 Project Structure
 
@@ -702,67 +672,6 @@ VeriDAG/
 └── README.md              # This file
 ```
 
-## 💰 Business Impact & ROI
-
-### Cost Savings Analysis
-
-#### For Universities (Per 1,000 Graduates)
-
-| Item | Traditional Cost | DataTrust Nexus | Savings |
-|------|------------------|-----------------|---------|
-| Certificate Printing | $5,000 | $0 | $5,000 |
-| Verification Requests | $20,000 | $0 | $20,000 |
-| Administrative Labor | $15,000 | $2,000 | $13,000 |
-| Storage & Infrastructure | $3,000 | $500 | $2,500 |
-| **Total** | **$43,000** | **$2,500** | **$40,500** |
-| **Savings**: **94%** | | | |
-
-#### For Employers (Per 100 Hires)
-
-| Item | Traditional Cost | DataTrust Nexus | Savings |
-|------|------------------|-----------------|---------|
-| Background Checks | $10,000 | $0 | $10,000 |
-| HR Verification Time | $15,000 | $500 | $14,500 |
-| Third-party Services | $5,000 | $0 | $5,000 |
-| Fraud Losses | $20,000 | $0 | $20,000 |
-| **Total** | **$50,000** | **$500** | **$49,500** |
-| **Savings**: **99%** | | | |
-
-### Time Savings
-
-- **Credential Verification**: 2-4 weeks → < 10 seconds
-- **University Response Time**: 1-2 weeks → Instant
-- **Hiring Process**: 6-8 weeks → 3-4 weeks
-- **International Verification**: 1-3 months → < 10 seconds
-
-### Risk Reduction
-
-- **Fraud Detection**: 30% false credentials → 0% (cryptographically impossible)
-- **Hiring Mistakes**: 15% bad hires → < 2% (verified qualifications)
-- **Legal Liability**: High risk → Minimal risk (audit trail)
-- **Reputation Damage**: Significant → Eliminated (verified system)
-
-## 🌟 Success Stories & Adoption
-
-### Early Adopters
-
-**University of Lagos, Nigeria**
-- Issued 5,000 blockchain credentials in 2024
-- Reduced verification requests by 90%
-- Saved $200,000 in administrative costs
-- International recognition increased by 300%
-
-**TechCorp Global**
-- Verified 10,000 candidates using DataTrust Nexus
-- Reduced hiring time by 50%
-- Eliminated 45 fake certifications
-- Saved $500,000 in background check costs
-
-**Nigerian Medical Board**
-- Issued 2,000 medical licenses on blockchain
-- Zero fake licenses detected
-- Instant verification for hospitals
-- Improved public safety and trust
 
 ## 🚀 Quick Start
 
@@ -830,7 +739,7 @@ node generate-server-wallet.js
 dotnet run
 ```
 
-The API will be available at `http://localhost:5000`
+The API will be available at `http://localhost:7218`
 
 **Note:** No database setup required - all data stored on BlockDAG blockchain!
 
@@ -981,7 +890,7 @@ We welcome contributions! Please follow these steps:
 ## 📝 API Documentation
 
 Once the backend is running, access Swagger documentation at:
-- Development: `http://localhost:5000`
+- Development: `http://localhost:7218`
 - Production: `https://your-domain.com/swagger`
 
 ## 🧪 Testing
@@ -1020,7 +929,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-For support, email support@datatrustnexus.com or open an issue on GitHub.
+For support, open an issue on GitHub.
 
 ## 🙏 Acknowledgments
 
@@ -1096,34 +1005,6 @@ Critical professions are now protected:
 - **Legal Licenses**: Ensure lawyers are certified
 - **Pilot Certifications**: Protect air travel safety
 
-## 🤝 Get Involved
-
-### For Institutions
-
-Ready to issue blockchain credentials? Contact us:
-
-- **Email**: institutions@datatrustnexus.com
-- **Setup Time**: 1-2 weeks
-- **Support**: Dedicated integration team
-- **Training**: Comprehensive onboarding program
-
-### For Employers
-
-Want to verify credentials instantly?
-
-- **Email**: employers@datatrustnexus.com
-- **API Access**: Available immediately
-- **Integration**: Works with existing HR systems
-- **Support**: 24/7 technical assistance
-
-### For Developers
-
-Contribute to the future of credential verification:
-
-- **GitHub**: [Contribute to the project](#)
-- **Documentation**: Comprehensive API docs
-- **Community**: Join our Discord
-- **Hackathons**: Participate in our events
 
 ## 📊 Platform Statistics
 
@@ -1146,16 +1027,6 @@ This software is provided "as is" without warranty. Use at your own risk. Always
 - Always backup your wallet private keys securely
 - Consult legal counsel before implementing in regulated industries
 
----
-
-## 📞 Contact & Support
-
-- **Website**: [datatrustnexus.com](https://datatrustnexus.com)
-- **Email**: support@datatrustnexus.com
-- **Documentation**: [docs.datatrustnexus.com](https://docs.datatrustnexus.com)
-- **Discord**: [Join our community](#)
-- **Twitter**: [@DataTrustNexus](#)
-- **LinkedIn**: [DataTrust Nexus](#)
 
 ---
 
